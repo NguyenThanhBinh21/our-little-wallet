@@ -49,8 +49,8 @@
 <div class="modal-back" id="budgetModal"><div class="modal"><h2>🐷 Ngân sách tháng</h2><div class="field"><label>Giới hạn chi tiêu mỗi tháng (VNĐ)</label><input id="budgetAmount" type="number" min="0" step="100000" placeholder="Ví dụ: 10000000"></div><div class="modal-actions"><button class="pill" id="cancelBudget">Hủy</button><button class="pill primary" id="saveBudget">Lưu ngân sách</button></div><div id="budgetMsg" class="status"></div></div></div>
 <script>
 // 1) Dán Project URL và anon/public key của Supabase vào hai dòng dưới.
-const SUPABASE_URL = 'YOUR_SUPABASE_URL';
-const SUPABASE_ANON_KEY = 'YOUR_SUPABASE_ANON_KEY';
+const SUPABASE_URL = 'https://aslytczyjxqnhgbpsjip.supabase.co';
+const SUPABASE_ANON_KEY = 'sb_publishable_Rr9abCKmmw9IGWu_xe5hRg_wbs4vRtx';
 const configured = SUPABASE_URL.startsWith('https://') && !SUPABASE_URL.includes('YOUR_') && !SUPABASE_ANON_KEY.includes('YOUR_');
 let sb=null, transactions=[], period='week', budget=0, editing=false;
 const $=id=>document.getElementById(id);
